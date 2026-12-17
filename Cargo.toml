@@ -1,0 +1,13 @@
+[package]
+name = "rustgrad"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[dev-dependencies]
+# Add rand / image later for Milestones 3 & 4
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
